@@ -1,0 +1,35 @@
+.Footer {
+    position: relative;
+    top:200px;
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    width:100%;
+}
+
+.footer-logo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+    img {
+        border-radius: 100%;
+    }
+}
+
+.footer-links {
+    display: flex;
+    gap: 20px;
+
+    a {
+        color: #cecece;
+        font-size: 15px;
+    }
+
+    a:hover {
+        color: rgb(207, 53, 11);
+    }
+}

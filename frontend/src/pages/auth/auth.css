@@ -1,0 +1,83 @@
+.login-page {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-page input,
+.login-page button {
+    width: 50%;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.31);
+}
+
+.login-page input {
+    font-size: 1.5em;
+    border: none;
+    padding: 10px;
+}
+
+.login-page button {
+    background-color: rgb(207, 53, 11);
+    font-size: 2em;
+    border: none;
+    padding: 7px 10px;
+    color: whitesmoke;
+    transition: all ease 0.2s;
+}
+
+.reset {
+    color: whitesmoke;
+    font-size: 1em;
+}
+
+.reset:hover {
+    color: rgb(207, 53, 11);
+}
+
+.options {
+    display: flex;
+    gap: 10px;
+}
+
+.the-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.the-logo img {
+    width: 70%;
+    border-radius: 100%;
+    border: 4px solid rgb(122, 7, 1);
+    cursor: pointer;
+}
+
+.login-page button:hover {
+    background-color: rgb(122, 7, 1);
+    cursor: pointer;
+    letter-spacing: 2px;
+}
+
+.login-page p {
+    color: whitesmoke;
+    text-align: left;
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 20px;
+}
+
+@media (max-width:991px) {
+
+    .login-page input,
+    .login-page button,
+    .login-page p {
+        font-size: 1em;
+    }
+    .login-page p{
+        width:90%;
+    }
+}

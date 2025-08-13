@@ -1,0 +1,260 @@
+.navbar {
+    position: relative;
+    display: flex;
+    top: 0;
+    width: 100%;
+    z-index: 4;
+    backdrop-filter: blur(51px);
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #1f1f1fe3;
+    box-shadow: 0px 0px 5px 0px black;
+    padding: 5px 10px;
+}
+
+.logo .logo-image {
+    width: 50%;
+    border-radius: 100%;
+    border: 4px solid rgb(111, 1, 1);
+}
+
+
+.links {
+    display: flex;
+    gap: 30px;
+    padding: 2px 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.main-links,
+.sec-links {
+    display: flex;
+    gap: 10px;
+}
+
+.links .main-links .link {
+    font-size: 35px;
+    background-color: rgb(210, 57, 1);
+    box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.079);
+    caret-color: transparent;
+    color: white;
+
+    border-radius: 100%;
+    text-decoration: none;
+    transition: all ease .2s;
+
+    display: flex;
+    justify-content: center;
+
+    padding: 7px;
+    text-align: center;
+}
+
+.auth-lv {
+    display: flex;
+    gap: 30px;
+    padding: 2px 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec-links {
+    display: flex;
+
+    .link-2 {
+        color: white;
+        font-size: 1.1vw;
+        text-decoration: none;
+        caret-color: transparent;
+        transition: all ease .2s;
+    }
+}
+
+.th-links {
+    display: flex;
+    gap: 10px;
+
+
+}
+
+.th-links .auth {
+    background-color: rgb(210, 57, 1);
+    color: white;
+    text-decoration: none;
+    caret-color: transparent;
+    border-radius: 20px;
+    padding: 8px 25px;
+    font-size: 1.7vw;
+    font-weight: 700;
+    box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.079);
+
+}
+
+
+
+/* active */
+.th-links .auth.active {
+    background-color: rgb(255, 132, 0);
+    color: white;
+}
+
+
+.links .link.active {
+    background-color: rgb(136, 0, 0);
+    caret-color: transparent
+}
+
+.link-2.active {
+    color: rgb(210, 57, 1);
+    text-shadow: 0px 0px 5px rgb(255, 138, 12);
+}
+
+
+
+/* hovers */
+
+
+.th-links .auth:hover {
+    background-color: rgb(255, 132, 0);
+    color: white;
+}
+
+.link-2:hover {
+    color: rgb(210, 57, 1);
+    text-shadow: 0px 0px 5px rgb(255, 138, 12);
+}
+
+.links .link:hover {
+    background-color: rgb(136, 0, 0);
+    color: white;
+}
+
+.burger {
+    display: none;
+}
+
+.burger {
+    color: white;
+    background-color: rgb(210, 57, 1);
+    border: none;
+    border-radius: 100%;
+    padding: 7px 10px;
+    font-size: 18px;
+}
+
+.search-bar {
+    position: relative;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    padding: 20px;
+    background-color: #1f1f1fe3;
+    box-shadow: 0px 0px 10px 0px #0f0e0e;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+
+    input {
+        width: 35%;
+        padding: 10px;
+        border-radius: 20px;
+        background-color: #ccc;
+        outline: none;
+        border: none;
+        caret-color: rgb(210, 57, 1);
+        font-size: 16px;
+        border: 3px solid rgb(23, 23, 23);
+        box-shadow: 0px 0px 10px 0px black;
+    }
+
+}
+
+.search-bar button {
+    background-color: rgb(210, 57, 1);
+    padding: 10px 13px;
+    text-align: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    border: none;
+    border-radius: 100%;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.104);
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background-color: rgb(136, 0, 0);
+}
+
+@media (max-width:991px) {
+    .search-bar {
+        position: relative;
+        width: 100%;
+        padding: 10px;
+
+        input {
+            width: 100%;
+        }
+    }
+
+    .auth-lv.open {
+        display: flex;
+        position: absolute;
+        flex-direction: column;
+        bottom: -290px;
+        padding: 10px;
+        left: 0;
+        width: 100%;
+        background-color: #191919;
+        box-shadow: 0px 0px 5px 0px black;
+    }
+
+    .auth {
+        font-size: 3vw;
+    }
+
+
+
+    .sec-links,
+    .th-links {
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    .sec-links .link-2,
+    .auth {
+        font-size: 20px !important;
+        padding: 10px;
+        border-radius: 20px;
+        text-align: center;
+        width: 300px;
+        background-color: rgb(210, 57, 1);
+    }
+
+    .link-2.active {
+        color: white;
+        background-color: rgb(255, 132, 0);
+    }
+
+    .links .main-links .link {
+        font-size: 23px;
+    }
+
+    .auth-lv {
+        display: none;
+    }
+
+    .mob {
+        display: none;
+    }
+
+    .burger {
+        display: block;
+    }
+}

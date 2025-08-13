@@ -1,0 +1,9 @@
+.shop {
+    display: flex;
+    padding: 20px;
+    height: 100%;
+}
+
+.lod {
+    height: 100vh;
+}
